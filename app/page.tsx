@@ -9,7 +9,10 @@ import Vision from "@/components/sections/Vision";
 export default function Home() {
   return (
     <>
-      <Navbar />
+   <div className="main bg-black text-white h-screen flex items-center justify-center text-4xl font-bold">
+    Madama Stipend toh dedo 🥺
+    </div> 
+      {/* <Navbar />
 
       <main className="bg-black text-white">
         <Hero />
@@ -24,7 +27,7 @@ export default function Home() {
         <LazySection id="final-cta" />
       </main>
 
-      <Footer />
+      <Footer /> */}
     </>
   );
 }
