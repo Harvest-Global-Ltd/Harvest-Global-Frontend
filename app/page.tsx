@@ -10,7 +10,7 @@ export default function Home() {
   return (
     <>
    <div className="main bg-black text-white h-screen mx-auto max-w-2xl flex items-center justify-center text-4xl font-bold">
-Due to internal reasons, the website is currently unavailable. We apologize for the inconvenience and appreciate your understanding.
+We’re upgrading and will be back soon
     </div> 
       {/* <Navbar />
 
