@@ -9,8 +9,8 @@ import Vision from "@/components/sections/Vision";
 export default function Home() {
   return (
     <>
-   <div className="main bg-black text-white h-screen flex items-center justify-center text-4xl font-bold">
-    Madama Stipend toh dedo 🥺
+   <div className="main bg-black text-white h-screen mx-auto max-w-2xl flex items-center justify-center text-4xl font-bold">
+Due to internal reasons, the website is currently unavailable. We apologize for the inconvenience and appreciate your understanding.
     </div> 
       {/* <Navbar />
 
